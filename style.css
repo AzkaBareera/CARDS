@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #f7f7f7, #fdfdfd);
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 0;
+    background: linear-gradient(to bottom, #ffffff, #f3f3f3);
+}
+
+.left,
+.right {
+    width: 50%;
+}
+
+.logo {
+    font-size: 64px;
+    color: #c75b2b;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.hero p {
+    font-size: 22px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.store-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.store-buttons img {
+    width: 170px;
+    height: auto;
+    display: block;
+}
+
+
+
+
+.right img {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: auto;
+    background: transparent;
+    border-radius: 28px;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+.section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 0;
+    background: #fafafa;
+}
+
+.section h3 {
+    font-size: 36px;
+    letter-spacing: 5px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.section p {
+    font-size: 28px;
+    line-height: 1.5;
+    color: #777;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: auto;
+    background: transparent;
+    border-radius: 28px;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+.text-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.channel-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.channel-icons img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.icons {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 20px;
+}
+
+.future-box-text {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.messages .text-box,.right .text-box {
+   text-align: center;
+
+} .future .container {
+    align-items: flex-start;
+}
+
+.footer {
+    width: 100%;
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.download-text {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.footer-buttons {
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.contact-text {
+    font-size: 22px;
+    color: #666;
+}
+
+.contact-text a {
+    text-decoration: none;
+    color: #3f7de8;
+    font-weight: bold;
+}
