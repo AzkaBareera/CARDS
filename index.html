@@ -4,108 +4,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catchub Landing Page</title>
+    <title>Catchub - Watch. Communicate. Create.</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= HERO SECTION ================= -->
-    <section class="hero">
-        <div class="container">
-            <div class="left">
-                <h1 class="logo">Catchub</h1>
-                <h2>WATCH. COMMUNICATE. CREATE.</h2>
-                <p>Everything you need to socialise</p>
-
-                <div class="store-buttons">
-                    <img src="images/play_store.png" alt="Play Store">
-                    <img src="images/app_store.png" alt="App Store">
+    <!-- Hero Section -->
+    <section class="hero-section hero">
+        <div class="container hero-container">
+            <div class="content-box text-box">
+                <img src="images/catchub-logo.png" alt="Catchub" class="main-logo">
+                <h1 class="hero-title">WATCH. COMMUNICATE. CREATE.</h1>
+                <p class="hero-subtitle">Everything you need to socialise</p>
+                <div class="apps-download-row">
+                    <a href="#"><img src="images/play_store.png" alt="Google Play store button"></a>
+                    <a href="#"><img src="images/app_store.png" alt="Apple App store button"></a>
                 </div>
             </div>
-
-            <div class="right">
-                <img src="images/top_screens.png" alt="Hero Mobile Design">
+            <div class="image-box">
+                <img src="images/top_screens.png" alt="Catchub mobile mockups app home screen" class="responsive-img">
             </div>
         </div>
     </section>
 
-    <!-- ================= CHANNELS SECTION ================= -->
-    <section class="section channels">
-        <div class="container">
-            <div class="left image-box">
-                <img src="images/channels-phone.png" alt="Channels App Screen">
+    <!-- Channels Section -->
+    <section class="wavy-section channels-bg">
+        <div class="container flex-row">
+            <div class="image-box">
+                <img src="images/channels-phone.png" alt="Channels interface mobile mockup" class="responsive-img">
             </div>
-
-
-            <!-- Right side text -->
-            <div class="right text-box">
-                <h3>CHANNELS</h3>
-
-                <p>
-                    Enjoy the videos and music you love.<br>
-                    Create your own business<br>
-                    or entertainment channel.
-                </p>
-
-            </div>
-
-        </div>
-    </section>
-    </section>
-
-    <!-- ================= MESSAGES SECTION ================= -->
-    <section class="section messages">
-        <div class="container">
-            <div class="left text-box">
-                <h3>MESSAGES</h3>
-                <p>
-                    Communicate seamlessly.<br>
-                    Create your own professional<br>
-                    or social group chat
-                </p>
-            </div>
-
-            <div class="right image-box">
-                <img src="images/messege-phone.png" alt="Messages App Screen">
+            <div class="content-box text-box">
+                <h2 class="section-heading">CHANNELS</h2>
+                <p class="section-text">Enjoy the videos and music you love. Create your own business or entertainment
+                    channel.</p>
             </div>
         </div>
     </section>
 
-    <!-- ================= FUTURE SECTION ================= -->
-    <section class="section future">
-        <div class="container future-row">
-            <div class="left image-box">
-                <img src="images/future-phone.png" alt="Future App Screen">
+    <!-- Messages Section -->
+    <section class="wavy-section messages-bg">
+        <div class="container flex-row row-reverse">
+            <div class="image-box">
+                <img src="images/messege-phone.png" alt="Messages chat interface mobile mockup" class="responsive-img">
             </div>
+            <div class="content-box text-box">
+                <h2 class="section-heading">MESSAGES</h2>
+                <p class="section-text">Communicate seamlessly. Create your own professional or social group chat.</p>
+            </div>
+        </div>
+    </section>
 
-            <div class="right text-box ">
-                <img src="images/icons.png" />
-                <div class="future-box-text">
-                    <h3>IN FUTURE</h3>
-                    <p>
-                        Communicate seamlessly.<br>
-                        Create your own professional<br>
-                        or social group chat
-                    </p>
+    <!-- In Future Section -->
+    <section class="wavy-section future-bg">
+        <div class="container flex-row">
+            <div class="image-box">
+                <img src="images/future-phone.png" alt="Future update feature mobile mockup" class="responsive-img">
+            </div>
+            <div class="content-box">
+                <!-- Single image containing all future icons strip -->
+                <div class="small-icons-container text-box">
+                    <img src="images/icons.png" alt="Future features icons row" class="future-icons-strip">
+
+                    <h2 class="section-heading">IN FUTURE</h2>
+                    <p class="section-text ">Communicate seamlessly. Create your own professional or social group
+                        chat.</p>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-        <p class="download-text">For download click here:</p>
-
-        <div class="store-buttons footer-buttons">
-            <img src="images/play_store.png" alt="Play Store">
-            <img src="images/app_store.png" alt="App Store">
+    <!-- Footer Section -->
+    <footer class="footer-area">
+        <p class="footer-download-text">For download click here:</p>
+        <div class="apps-download-row justify-center">
+            <a href="#"><img src="images/play_store.png" alt="Google Play store button"></a>
+            <a href="#"><img src="images/app_store.png" alt="Apple App store button"></a>
         </div>
-
-        <p class="contact-text">
-            Any question? <a href="#">CONTACT US</a>
-        </p>
+        <p class="contact-link-text">Any questions? Feel free to <a href="#" class="contact-link">CONTACT US</a></p>
+        <div class="brand-footer-logo">
+            <img src="images/peratude.png" alt="Peratude logo">
+        </div>
     </footer>
 
 </body>
