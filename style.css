@@ -59,10 +59,10 @@ body {
 }
 
 .section-text {
-    font-size: 11pt;
+    font-size: 22pt;
     color: #666666;
     line-height: 1.6;
-    max-width: 420px;
+
 }
 
 /* 1. Hero Section (Pure White Background) */
@@ -85,7 +85,7 @@ body {
 }
 
 .hero-subtitle {
-    font-size: 11pt;
+    font-size: 16pt;
     color: #555555;
     margin-bottom: 40px;
 }
@@ -93,10 +93,13 @@ body {
 .apps-download-row {
     display: flex;
     gap: 15px;
+
 }
 
 .apps-download-row img {
-    height: 45px;
+    height: 70px;
+    width: 180px;
+
 }
 
 /* --- WAVY BACKGROUND SECTIONS (As per image 165742.jpg) --- */
@@ -163,12 +166,12 @@ body {
 }
 
 .footer-download-text {
-    font-size: 10.5pt;
+    font-size: 16pt;
     color: #333333;
 }
 
 .contact-link-text {
-    font-size: 10pt;
+    font-size: 12pt;
     color: #444444;
 }
 
@@ -183,7 +186,8 @@ body {
 }
 
 .brand-footer-logo img {
-    height: 35px;
+    height: 60px;
+    width: 60px;
 }
 
 /* Responsive adjustments for mobile viewports */
