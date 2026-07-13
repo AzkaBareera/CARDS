@@ -1,0 +1,452 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.poppins-extralight {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.poppins-semibold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.poppins-black {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.poppins-thin-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.poppins-extralight-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.poppins-light-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.poppins-regular-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.poppins-medium-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.poppins-semibold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.poppins-bold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.poppins-extrabold-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.poppins-black-italic {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+body {
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    background: #ffffff;
+}
+
+/* HEADER */
+.top-header {
+    height: 110px;
+    background: #fff;
+    display: flex;
+    align-items: flex-start;
+    padding: 12px 25px;
+
+}
+
+.logo-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #a23535;
+    margin-top: 6px;
+
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RED SECTION */
+.submission-section {
+    width: calc(100% - 40px);
+    margin: -30px 30px 20px;
+    background: #973433;
+    min-height: 1120px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* bottom right white corner */
+.submission-section::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 170px;
+    height: 170px;
+    background: white;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.submission-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 70px 90px;
+    /* top padding reduced */
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+/* LEFT SIDE */
+.left-content {
+    flex: 1;
+    position: relative;
+    padding-top: 200px;
+    /* heading moved upward */
+}
+
+.left-content h1 {
+    font-size: 78px;
+    line-height: 1;
+    color: white;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.desc {
+    max-width: 470px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1d1111;
+    margin-bottom: 18px;
+    font-weight: 500;
+    font-family: 'Montserrat' !important;
+
+
+}
+
+.close-text {
+    font-size: 24px;
+    line-height: 1.35;
+    font-weight: 900;
+    color: #111;
+}
+
+/* LEFT SIDE DECORATIVE BOXES */
+.square {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: white;
+}
+
+.sq1 {
+    top: 380px;
+    /* moved closer to paragraph */
+    left: 400px;
+}
+
+.sq2 {
+    top: 470px;
+    /* moved closer to bold text */
+    left: 370px;
+}
+
+/* RIGHT FORM */
+.right-form {
+    width: 430px;
+}
+
+.right-form input,
+.right-form textarea {
+    width: 100%;
+    font-family: sans-serif;
+    background: transparent;
+    border: 2px solid #cbc0c0;
+    color: rgb(198, 188, 188);
+    outline: none;
+    margin-bottom: 14px;
+    font-size: 20px;
+    padding: 6px 6px;
+
+}
+
+.right-form input::placeholder,
+.right-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    font-weight: 300;
+    padding-left: 4px;
+}
+
+.right-form textarea {
+    min-height: 78px;
+    resize: none;
+    padding-top: 12px;
+}
+
+/* focus effect */
+.right-form input:focus,
+.right-form textarea:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+
+.right-form h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111;
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+
+.small-text {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.4;
+    margin-bottom: 14px;
+    font-weight: bolder;
+}
+
+/* award blocks */
+.award-block {
+    margin-bottom: 16px;
+}
+
+.award-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* center alignment */
+    margin-bottom: 8px;
+}
+
+/* custom checkbox */
+.check-wrap {
+    display: flex;
+    align-items: center;
+    /* checkbox and label center */
+    gap: 10px;
+    cursor: pointer;
+    position: relative;
+    color: #f3f3f3;
+}
+
+.check-wrap input {
+    display: none;
+}
+
+.custom-check {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+    margin-bottom: 14px;
+}
+
+/* tick when checked */
+.check-wrap input:checked+.custom-check::after {
+    content: "✓";
+    position: absolute;
+    top: -5px;
+    left: 1px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.award-label {
+    font-size: 15px;
+    color: #f0eaea;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+
+/* right side small square */
+.mini-square {
+    width: 14px;
+    height: 14px;
+    background: white;
+    flex-shrink: 0;
+    margin-bottom: 14px;
+}
+
+/* button */
+.submit-btn {
+    margin-top: 24px;
+    background: rgb(254, 254, 254);
+    color: #333;
+    border: none;
+    padding: 8px 24px;
+    font-size: 22px;
+    cursor: pointer;
+    min-width: 370px;
+    text-align: center;
+}
+
+.submit-btn:hover {
+    transform: translateY(-1px);
+}
+
+/* responsive */
+@media (max-width: 1100px) {
+    .submission-container {
+        flex-direction: column;
+    }
+
+    .right-form {
+        width: 100%;
+    }
+
+    .left-content {
+        padding-top: 40px;
+    }
+
+    .sq1,
+    .sq2 {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .submission-container {
+        padding: 40px 24px 70px;
+    }
+
+    .left-content h1 {
+        font-size: 48px;
+    }
+
+    .desc {
+        font-size: 15px;
+    }
+
+    .close-text {
+        font-size: 20px;
+    }
+
+    .submit-btn {
+        min-width: 100%;
+        font-size: 18px;
+    }
+}
+
+.award-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    /* this makes label and right square on same center line */
+    margin-bottom: 8px;
+}
+
+.mini-square {
+    width: 14px;
+    height: 14px;
+    background: #fff;
+
+    margin-right: 160px;
+    /* remove any extra top shift */
+}
+
+
+/* update.......  fixes*/
+
+.right-form input {
+    min-height: 42px;
+    padding: 0 14px;
+
+
+}
+
+.right-form textarea {
+    width: 100%;
+    vertical-align: top;
+    min-height: 22px;
+    padding: 4px 14px;
+    resize: none;
+}
