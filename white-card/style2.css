@@ -15,7 +15,9 @@ body {
     background: #f5f5f5;
     font-family: "Montserrat", "Poppins", "Roboto", Arial, Helvetica, sans-serif;
 
-    /* justify-content: center; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 /* Main page wrapper */
@@ -41,7 +43,7 @@ body {
 
 .hero-content {
     width: 100%;
-    max-width: none;
+    max-width: 390px;
     margin: 0 auto;
 }
 
@@ -96,6 +98,8 @@ body {
 .content-area {
     background: #fff;
     padding: 42px 62px 52px 62px;
+
+
 }
 
 .club-section {
@@ -133,7 +137,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 4px;
+    gap: 12px;
 }
 
 /* single club */
@@ -248,4 +252,9 @@ body {
         font-size: 24px;
 
     }
+}
+
+.test {
+    max-width: 390px;
+    margin: 0 auto;
 }
