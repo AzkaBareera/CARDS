@@ -26,6 +26,7 @@ body {
 
     background: #ffffff;
     min-height: 100vh;
+
 }
 
 
@@ -38,13 +39,13 @@ body {
     color: #fff;
     padding: 30px 35px 90px;
     overflow: hidden;
+    padding: 30px 100px 120px 100px;
 
 }
 
+
 .hero-content {
     width: 100%;
-    max-width: 390px;
-    margin: 0 auto;
 }
 
 .hero-logo {
@@ -72,12 +73,14 @@ body {
 }
 
 .hero p {
-    font-size: 13px;
-    line-height: 1.75;
     color: #f3f3f3;
     font-weight: 600;
     margin-bottom: 22px;
     max-width: 100%;
+    line-height: 1.75 !important;
+    font-size: 16px !important;
+    width: 1200px;
+    ;
 }
 
 /* white diagonal cut at bottom right */
@@ -97,17 +100,18 @@ body {
 ========================= */
 .content-area {
     background: #fff;
-    padding: 42px 62px 52px 62px;
+    padding: 60px;
 
 
 }
 
 .club-section {
     margin-bottom: 78px;
+    margin-top: 30px;
 }
 
 .last-club-section {
-    margin-bottom: 30px;
+    margin-bottom: 50px;
 }
 
 /* title row */
@@ -116,12 +120,14 @@ body {
     align-items: center;
     gap: 10px;
     margin-bottom: 26px;
+    margin-left: 80px;
 }
 
 .title-icon {
     width: 22px;
     height: 22px;
     object-fit: contain;
+
 }
 
 .section-title h3 {
@@ -130,14 +136,13 @@ body {
     color: #000;
     line-height: 1;
     text-transform: uppercase;
+
 }
 
 /* row of clubs */
 .club-row {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 12px;
+    justify-content: space-around;
 }
 
 /* single club */
@@ -145,6 +150,7 @@ body {
     width: 80px;
     text-align: center;
     flex-shrink: 0;
+
 
 }
 
@@ -161,7 +167,7 @@ body {
     font-size: 11px;
     line-height: 1.1;
     color: #a6262c;
-    font-weight: 800;
+    font-weight: 900;
     margin-bottom: 3px;
 }
 
@@ -170,7 +176,7 @@ body {
     font-size: 11px;
     line-height: 1.1;
     color: #000;
-    font-weight: 800;
+    font-weight: 900;
 }
 
 
@@ -181,7 +187,7 @@ body {
     position: relative;
     background: #a6262c;
     color: #fff;
-    padding: 56px 48px 66px;
+    padding: 56px 80px 80px;
     overflow: hidden;
 }
 
@@ -191,7 +197,7 @@ body {
     font-weight: 900;
     text-transform: uppercase;
     max-width: 400px;
-    text-align: center;
+
 }
 
 .footer-cut {
@@ -252,9 +258,4 @@ body {
         font-size: 24px;
 
     }
-}
-
-.test {
-    max-width: 390px;
-    margin: 0 auto;
 }
